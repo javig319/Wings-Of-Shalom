@@ -657,6 +657,8 @@ body{top:0!important}
 .info-row.rev{direction:rtl}.info-row.rev>*{direction:ltr}
 .info-media{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-3)}
 .info-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+/* Full-frame media — shows the complete image, never cropped */
+.info-media.full img{height:auto;aspect-ratio:auto;object-fit:contain}
 .prose-accent p{color:var(--brand-700)}
 .on-dark .prose-accent p{color:#D7E1F5}
 /* Stat cards (count-up) */
