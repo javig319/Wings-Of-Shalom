@@ -672,11 +672,11 @@ body{top:0!important}
 /* Team ovals */
 .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4)}
 .team-card{text-align:center}
-.team-oval{width:180px;height:230px;object-fit:cover;border-radius:50%;margin:0 auto 1rem;
-  border:5px solid #fff;box-shadow:var(--sh-3)}
+.team-oval{width:200px;height:200px;aspect-ratio:1/1;object-fit:cover;border-radius:50%;
+  margin:0 auto 1rem;border:5px solid #fff;box-shadow:var(--sh-3)}
 .team-card h3{margin:0 0 .1rem;font-family:var(--font-body);font-weight:800;color:var(--brand-700)}
 .team-card .role{color:var(--gold-600);font-weight:600;font-size:.9rem}
-.team-featured .team-oval{width:230px;height:290px}
+.team-featured .team-oval{width:260px;height:260px}
 /* Warm collage band tint for Our Story */
 .collage{position:relative;overflow:hidden}
 .collage .bg{position:absolute;inset:0;z-index:0}
