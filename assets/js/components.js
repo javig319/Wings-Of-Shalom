@@ -77,7 +77,7 @@
         </div>
         <div>
           <h4>Explore</h4>
-          <div class="fnav">${NAV.map(n => `<a href="${n.href}">${n.label}</a>`).join("")}</div>
+          <div class="fnav">${NAV.map(n => `<a href="${n.href}">${n.label}</a>`).join("")}<a href="index.html#stay-connected">Stay Connected</a></div>
         </div>
         <div>
           <h4>Contact</h4>
