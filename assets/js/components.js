@@ -94,8 +94,12 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span data-year>${year}</span> <span class="notranslate" translate="no">Wings of Shalom</span> · A 501(c)(3) Nonprofit Organization</span>
+        <span>© <span data-year>${year}</span> <span class="notranslate" translate="no">Wings of Shalom</span>™. All Rights Reserved.</span>
         <span style="display:flex;gap:1.2rem"><a href="contact.html">Contact</a><a href="worship-flags.html">Worship Flags</a></span>
+      </div>
+      <div class="footer-legal">
+        <p>“<span class="notranslate" translate="no">Wings of Shalom</span>” and the <span class="notranslate" translate="no">Wings of Shalom</span> logo are trademarks of <span class="notranslate" translate="no">Wings of Shalom</span>.</p>
+        <p><span class="notranslate" translate="no">Wings of Shalom</span> is a registered 501(c)(3) non-profit organization (EIN: 39-3440375). Contributions are tax-deductible to the extent permitted by law.</p>
       </div>
     </div>
   </footer>`;

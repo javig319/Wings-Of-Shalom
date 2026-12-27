@@ -520,6 +520,12 @@ body{top:0!important}
 .socials a:hover{transform:translateY(-3px);background:var(--grad-brand)}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:1.4rem 0;display:flex;
   flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;color:#8E9BBE;font-size:.85rem}
+/* Trademark + 501(c)(3) legal notice, under the footer bottom row */
+.footer-legal{padding:0 0 1.6rem;color:#8E9BBE;font-size:.75rem;line-height:1.7;
+  text-align:center;max-width:72ch;margin-inline:auto;
+  /* keep "501(c)(3)" literal — the body font ligates (c) into a © glyph */
+  font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0,"clig" 0}
+.footer-legal p{margin:.25rem 0}
 
 /* ---------- 14. Motion / scroll-reveal ------------------------------------- */
 [data-reveal]{opacity:0;transform:translateY(28px);
